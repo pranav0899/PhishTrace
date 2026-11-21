@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+
+# Local data created while using the app
+database/investigations.db
+data/evidence/
+reports/*.pdf

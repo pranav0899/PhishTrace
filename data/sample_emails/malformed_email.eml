@@ -1,0 +1,11 @@
+From: broken.sender@example.com
+To: pranav.test@example.com
+Subject: Malformed test email
+Date: not a real date
+Content-Type: multipart/mixed; boundary="NEVER_CLOSED"
+
+--NEVER_CLOSED
+Content-Type: text/plain
+
+This message has a boundary that is never closed and an invalid date header.
+Visit http://192.0.2.77/login

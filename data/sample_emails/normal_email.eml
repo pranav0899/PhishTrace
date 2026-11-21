@@ -1,0 +1,16 @@
+From: Priya Sharma <priya.sharma@example.com>
+To: pranav.test@example.com
+Subject: Notes from today's lecture
+Date: Tue, 17 Nov 2026 18:30:00 +0530
+Message-ID: <lecture-notes-001@example.com>
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=example.com;
+ dkim=pass header.d=example.com; dmarc=pass header.from=example.com
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi Pranav,
+
+Here are my notes from today's lecture. Let me know if anything is unclear.
+
+Priya

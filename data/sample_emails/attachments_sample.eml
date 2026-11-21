@@ -1,0 +1,65 @@
+From: Accounts Team <accounts@invoices-example.example>
+To: pranav.test@example.com
+Subject: Documents for your review
+Date: Wed, 18 Nov 2026 11:00:00 +0530
+Message-ID: <attach-test-001@invoices-example.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9058165989774465404=="
+
+--===============9058165989774465404==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please find the attached documents.
+
+--===============9058165989774465404==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+MIME-Version: 1.0
+
+TVpUaGlzIGlzIE5PVCBhIHJlYWwgcHJvZ3JhbS4gSGFybWxlc3MgdGVzdCBkYXRhIGZvciBQaGlz
+aFRyYWNlLgo=
+
+--===============9058165989774465404==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="report.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKJSBoYXJtbGVzcyB0ZXN0IGZpbGUK
+
+--===============9058165989774465404==
+Content-Type: image/jpeg
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="photo.jpg"
+MIME-Version: 1.0
+
+TVpUaGlzIGlzIE5PVCBhIHJlYWwgcHJvZ3JhbS4gSGFybWxlc3MgdGVzdCBkYXRhIGZvciBQaGlz
+aFRyYWNlLgo=
+
+--===============9058165989774465404==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="macro.docm"
+MIME-Version: 1.0
+
+UEsDBGhhcm1sZXNzIHRlc3QgZGF0YQ==
+
+--===============9058165989774465404==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="notes.txt"
+MIME-Version: 1.0
+
+SnVzdCBzb21lIHBsYWluIG5vdGVzLgo=
+
+--===============9058165989774465404==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="archive.zip"
+MIME-Version: 1.0
+
+UEsDBGhhcm1sZXNzIHRlc3QgZGF0YQ==
+
+--===============9058165989774465404==--

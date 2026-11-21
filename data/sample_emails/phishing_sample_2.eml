@@ -1,0 +1,18 @@
+From: "PayPal Service" <service@paypal-security.example>
+To: pranav.test@example.com
+Subject: Action required on your account
+Date: Tue, 17 Nov 2026 10:00:00 +0530
+Message-ID: <xyz789@mailer.other-domain.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Please review your account:</p>
+<p><a href="https://paypal.com.account-check.example/login">paypal.com</a></p>
+<p><a href="https://bit.ly/3AbCdEf">Click here</a></p>
+<p><a href="https://xn--pypal-4ve.example/signin">https://paypal.com</a></p>
+<p><a href="https://www.paypal.com@203.0.113.99/secure">Open invoice</a></p>
+<p><a href="https://www.google.com/">Google</a></p>
+</body>
+</html>
